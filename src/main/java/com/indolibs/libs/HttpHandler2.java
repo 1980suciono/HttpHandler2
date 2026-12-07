@@ -190,7 +190,7 @@ public class HttpHandler2 {
 		}
     }
 
-    public class HttpDataLoader<T> extends Thread implements HttpHelper<T> {
+    public class HttpDataLoader<T> extends Thread implements HttpContent<T> {
         private String[] dataPosting;
         private String[] headers;
         private String jsonStr;

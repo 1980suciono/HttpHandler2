@@ -1,6 +1,6 @@
 package com.indolibs.libs;
 
-interface HttpHelper<T>{
+interface HttpContent<T>{
 	Object getStrObj() throws Exception;
 	T getValue();
 	void message(String str);
